@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mandatory Election Worker Training Session</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #f4f7f6;
+            --doc-bg: #ffffff;
+            --text-main: #1a1a1a;
+            --text-muted: #4a4a4a;
+            --accent: #2c3e50;
+            --border-color: #e0e0e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-size: 18px; /* Large baseline for comfortable mobile viewing */
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            padding: 1rem;
+        }
+
+        .document-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--doc-bg);
+            padding: 2rem 1.5rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            color: var(--accent);
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            text-align: center;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-align: center;
+            margin: 2rem 0 1.5rem 0;
+            color: #1a1a1a;
+        }
+
+        p {
+            margin-bottom: 1.25rem;
+        }
+
+        strong {
+            font-weight: 700;
+        }
+
+        /* Header Details */
+        .header-details {
+            display: flex;
+            flex-direction: column;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .header-details div {
+            margin-bottom: 0.5rem;
+        }
+
+        @media (min-width: 600px) {
+            .header-details {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+
+        /* Memo Meta Data */
+        .memo-meta {
+            margin-bottom: 2rem;
+        }
+
+        .subject {
+            font-weight: 800;
+            text-transform: uppercase;
+            margin: 1.5rem 0;
+            padding: 1rem;
+            background-color: #f8f9fa;
+            border-left: 5px solid var(--accent);
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Detail List */
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            gap: 0.5rem 1rem;
+            margin: 1.5rem 0;
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .detail-label {
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        /* Sign-off */
+        .sign-off {
+            margin-top: 3rem;
+            padding-top: 2rem;
+        }
+
+        .signature-block {
+            margin-top: 2rem;
+        }
+
+        .signature-name {
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        /* Footer */
+        .footer-note {
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .motto {
+            font-weight: 700;
+            font-style: italic;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        /* Schedule Layout (Mobile-First) */
+        .schedule-container {
+            margin-top: 1rem;
+        }
+
+        .schedule-item {
+            display: flex;
+            flex-direction: column;
+            padding: 1.25rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .schedule-item:last-child {
+            border-bottom: none;
+        }
+
+        .schedule-time {
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .schedule-event {
+            color: var(--text-main);
+        }
+
+        .session-title {
+            font-weight: 700;
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        @media (min-width: 600px) {
+            .schedule-item {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+            .schedule-time {
+                width: 35%;
+                padding-right: 1.5rem;
+                margin-bottom: 0;
+                text-align: right;
+                border-right: 3px solid var(--accent);
+            }
+            .schedule-event {
+                width: 65%;
+                padding-left: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PAGE 1: OFFICIAL NOTICE -->
+    <main class="document-container" aria-label="Official Election Briefing Notice">
+        
+        <header>
+            <h1>
+                Main Office, Tangkak Municipal Council<br>
+                <span style="font-size: 1rem; font-weight: 600; color: var(--text-muted);">84900 Tangkak, Johor</span>
+            </h1>
+        </header>
+
+        <div class="header-details">
+            <div><em>Please cite our reference number in all correspondence.</em></div>
+            <div>
+                <strong>Reference No.:</strong> MDT 100-19/1<br>
+                <strong>Date:</strong> June 19, 2026<br>
+                <strong>Islamic Date:</strong> 03 Muharram 1448H
+            </div>
+        </div>
+
+        <section class="memo-meta">
+            <p><strong>TO:</strong> AS PER ATTACHMENT</p>
+            <p>Dear Sir or Madam,</p>
+            
+            <div class="subject">
+                Mandatory Training Session for Precinct Chief Judges (KTM) and Poll Workers / Tally Clerks (KP/KMU) (KP1) in Preparation for the 16th Johor State Legislature General Election
+            </div>
+        </section>
+
+        <section class="memo-body">
+            <p>Reference is made to the above matter.</p>
+            
+            <p>2. In preparation for the 16th Johor State Legislature General Election scheduled for Saturday, July 11, 2026, please be informed that the Office of the Director of Elections for N.11 Serom will be conducting a mandatory training session for all Precinct Chief Judges (KTM) and Poll Workers / Tally Clerks (KP/KMU) (KP1). The details of the session are as follows:</p>
+
+            <div class="detail-grid">
+                <div class="detail-label">Date:</div>
+                <div>Monday, June 22, 2026</div>
+                
+                <div class="detail-label">Time:</div>
+                <div>7:30 a.m. – 5:00 p.m.</div>
+                
+                <div class="detail-label">Venue:</div>
+                <div>Sultan Ibrahim Diamond Jubilee Auditorium, Tangkak</div>
+                
+                <div class="detail-label">Dress Code:</div>
+                <div>Business Casual</div>
+            </div>
+
+            <p>3. Your attendance is <strong>MANDATORY</strong>, as this orientation is highly critical for reviewing the standard operating procedures and administrative protocols for Election Day. We respectfully request that Department Heads or Employers grant an administrative leave or excused absence for the involved staff members to attend this scheduled training.</p>
+
+            <p>4. Your cooperation and attention to this matter are highly appreciated. Thank you in advance for your dedicated service.</p>
+        </section>
+
+        <section class="sign-off">
+            <p>Respectfully,</p>
+            <p><strong>"IN SERVICE TO OUR NATION"</strong></p>
+            
+            <div class="signature-block">
+                <p><em>(Signed)</em></p>
+                <p class="signature-name">(Shamsul Ariff bin Sulaiman)</p>
+                <p>President</p>
+                <p>Concurrently Serving as Director of Elections, N.11 Serom</p>
+            </div>
+            
+            <p style="margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-muted);">
+                cc: Assistant Director of Elections
+            </p>
+        </section>
+
+        <footer class="footer-note">
+            <span class="motto">'TANGKAK TOWARDS A CLEAN, GREEN, AND HAPPY MUNICIPALITY'</span>
+            Phone: 06-9781261 / 9782226 &nbsp;|&nbsp; Fax: 06-9782670 / 9785741<br>
+            Email: mdtgk@johor.gov.my &nbsp;|&nbsp; Website: http://www.mdtangkak.gov.my
+        </footer>
+    </main>
+
+
+    <!-- PAGE 2: SCHEDULE -->
+    <main class="document-container" aria-label="Election Worker Training Schedule">
+        
+        <h2>
+            ELECTION WORKER TRAINING SCHEDULE<br>
+            <span style="font-size: 1rem; color: var(--text-muted);">16TH JOHOR STATE LEGISLATURE GENERAL ELECTION</span>
+        </h2>
+
+        <div style="text-align: center; font-weight: 800; background: var(--accent); color: white; padding: 0.75rem; border-radius: 8px; margin-bottom: 1.5rem;">
+            PRECINCT CHIEF JUDGES AND POLL WORKER 1
+        </div>
+
+        <div class="schedule-container">
+            
+            <div class="schedule-item">
+                <div class="schedule-time">7:30 a.m. – 8:15 a.m.</div>
+                <div class="schedule-event">Registration &amp; Breakfast</div>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-time">8:20 a.m. – 8:45 a.m.</div>
+                <div class="schedule-event">
+                    Invocation<br>
+                    State Anthem (Lagu Bangsa Johor)<br>
+                    National Anthem (Negaraku)<br>
+                    Election Worker's Oath
+                </div>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-time">9:00 a.m. – 10:30 a.m.</div>
+                <div class="schedule-event">
+                    <span class="session-title">Session 1:</span>
+                    Administrative Briefing by the Office of the Director of Elections.<br>
+                    Roles and Responsibilities of Precinct Chief Judges (Briefing &amp; Simulation).
+                </div>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-time">10:45 a.m. – 11:00 a.m.</div>
+                <div class="schedule-event">Morning Break</div>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-time">11:00 a.m. – 1:00 p.m.</div>
+                <div class="schedule-event">
+                    <span class="session-title">Session 2:</span>
+                    Roles and Responsibilities of Precinct Chief Judges (Briefing &amp; Simulation).
+                </div>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-time">1:00 p.m. – 2:30 p.m.</div>
+                <div class="schedule-event">Lunch Break</div>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-time">2:30 p.m. – 5:00 p.m.</div>
+                <div class="schedule-event">
+                    <span class="session-title">Session 3:</span>
+                    Systems Briefing and Practical Training on Form Completion.
+                </div>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-time">5:00 p.m.</div>
+                <div class="schedule-event">Afternoon Refreshments and Dismissal</div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
